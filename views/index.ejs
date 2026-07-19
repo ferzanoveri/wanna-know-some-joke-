@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles/main.css" />
+    <title>Capstone Project - Use a Public API</title>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Wanna Know Some Joke?</h1>
+      <div class="card">
+        <% if(locals.content) { %>
+          <% if(content.joke){ %>
+            <div class="content">
+              <p><%= content.joke %></p>
+            </div>
+          <% } else {%>
+            <div class="content">
+              <p><%= content.setup %></p>
+              <p><%= content.delivery %></p>
+            </div>
+          <% } %>
+          <form action="/submit" method="post">
+            <!-- <label for="wordInput">Enter Word</label>
+            <input type="text" name="word" id="wordInput"/> -->
+            <button type="submit">AGAIN</button>
+          </form>
+        <% } else { %>
+          
+          <form action="/submit" method="post">
+            <!-- <label for="wordInput">Enter Word</label>
+            <input type="text" name="word" id="wordInput"/> -->
+            <button type="submit">ROLL</button>
+          </form>
+        <% } %>
+      </div>
+    </div>
+  </body>
+</html>

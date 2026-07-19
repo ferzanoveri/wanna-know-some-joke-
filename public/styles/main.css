@@ -1,0 +1,65 @@
+:root {
+  --card-height: 65vh;
+  --card-width: calc(var(--card-height) / 1.5);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  min-height: 100vh;
+  background-color: #212534;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+h1 {
+  color: white;
+  font-family: "Titan One", cursive;
+  margin-bottom: 20px;
+}
+
+.card {
+  width: var(--card-width);
+  /* height: var(--card-height); */
+  background-color: white;
+  border-radius: 6px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.card > .content > p {
+  text-align: justify;
+}
+
+input {
+  padding: 12px;
+  width: 100%;
+  border-radius: 8px;
+  font-size: 16px;
+  border: none;
+  background-color: lightgray;
+  margin-top: 5px;
+}
+
+input:focus {
+  outline: none;
+}
+
+button {
+  margin-top: 10px;
+  width: 100%;
+  padding: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  border: none;
+  background-color: #212534;
+  color: white;
+}
